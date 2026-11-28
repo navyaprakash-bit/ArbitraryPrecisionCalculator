@@ -1,0 +1,19 @@
+# Executables
+apc
+a.out
+
+# Object files
+*.o
+
+# ZIP archives
+*.zip
+
+# Backup files
+*.backup
+*.bak
+*.before_division_fix
+*.power-backup
+
+# Test files
+power_test.txt
+APC/
